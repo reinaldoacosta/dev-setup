@@ -1,0 +1,8 @@
+# In the diff view, use arrow keys to move within the diff
+# instead of jumping to the previous/next commit.
+bind diff <Up>   move-up
+bind diff <Down> move-down
+
+# In the main view, expand the selected commit full-screen with Enter
+# (same as pressing Shift+O / d). Press q to go back to the commit list.
+bind main <Enter> view-diff

@@ -166,6 +166,9 @@ fi
 if [ -f "$HOME/.pryr" ] ; then
   rm -f ~/.pryr
 fi
+if [ -f "$HOME/.tigrc" ] ; then
+  rm -f ~/.tigrc
+fi
 
 cp "$DIR/gemrc" ~/.gemrc
 cp "$DIR/gitconfig" ~/.gitconfig
@@ -175,6 +178,7 @@ cp "$DIR/gorc" ~/.gorc
 cp "$DIR/pryrc" ~/.pryrc
 cp "$DIR/alias" ~/.ralias
 cp "$DIR/nanorc" ~/.nanorc
+cp "$DIR/tigrc" ~/.tigrc
 #cp "$DIR/tmux-session-connect" ~/.tmux-session-connect
 
 
